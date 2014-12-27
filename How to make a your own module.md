@@ -30,6 +30,21 @@ Make a new file in your favorite editor paste this in
                     {'type':'text', 'label':'Apikey', 'name':'newznab_apikey'},
                     {'type': 'bool', 'label': 'Use SSL', 'name': 'newznab_ssl'}
                 ]})
+    
+Great you have made a settings page to your module! Lets check it out.
+
+It should look something like this:
+pic
+
+Next step is to set the index. Cherrypys index is something special. Add this to your module.
+
+    # exposes the module to the handler. (So /mynewmodule return something)
+    @cherrypy.expose()
+    # Adds user control so this is protected
+    @require()
+    def index(self):
+        # Fetches the html page your created in /interfaces/default/html and the js file in              interfaces/default/js 
+        return htpc.LOOKUP.get_template('sickbeard.html').render(scriptname='sickbeard') 
 
 
 In the modules folder, save your file (mynewmodule.py)
