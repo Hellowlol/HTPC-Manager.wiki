@@ -2,6 +2,8 @@ Welcome to the HTPC-Manager wiki!
 
 Windows:
 
+[Full Screenshot Guide](http://www.htpcguides.com/install-htpc-manager-windows/)
+
 For ssl:
 
 https://pypi.python.org/packages/2.7/p/pyOpenSSL/
