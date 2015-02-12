@@ -16,3 +16,5 @@ https://pypi.python.org/pypi?:action=display&name=psutil#downloads
 
 Linux Ninjas:
 Use your package mananger
+
+[Ubuntu Step-by-step Guide](http://www.htpcguides.com/install-htpc-manager-ubuntu-linux/)
