@@ -3,7 +3,9 @@ This guide goes over how to switch the FreeNAS HTPC-Manager plugin to Hellowlol'
 You will need ssh access to your FreeNAS box to do this.<br>These notes go over downloading HTPC-Manager into it's own plugin jail. You can also install HTPC-Manager along with other plugins into one plugin jail.
 
 Install the default HTPC-Manager plugin from the FreeNAS web interface
-`Plugins > Available`
+````
+Plugins > Available
+````
 
 SSH to your FreeNAS box<br>It's up to you to figure this step out
 
