@@ -49,7 +49,6 @@ Git clone Hellowlol's fork
 ````
 git clone https://github.com/Hellowlol/HTPC-Manager.git HTPC-Manager
 ````
-````
 
 If `git clone` fails, you may need to install it
 ````
