@@ -1,12 +1,16 @@
+While you can install HTPC-Manager via the plugins interface in FreeNAS, it is the version from styxit. this guide will go over how to switch the FreeNAS HTPC-Manager plugin to Hellowlol's fork.
+
 You will need ssh access to your FreeNAS box to do this.<br>These notes go over downloading HTPC-Manager into it's own plugin jail. You can also install HTPC-Manager along with other plugins into one plugin jail.
 
-Install the default HTPC-Manager plug in the FreeNAS web interface
+Install the default HTPC-Manager plugin from the FreeNAS web interface
 `Plugins > Available`
 
 SSH to your FreeNAS box<br>It's up to you to figure this step out
 
 Switch to the htpc-manager plugin jail.<br>Find the jail ID HTPC-Manager is running as
-`jls`
+````
+jls
+````
 
 You will see all your jails
 ````
@@ -15,30 +19,48 @@ You will see all your jails
 ````
 
 Execute the jail shell for this jail (make sure you enter the correct JID from the list above in the command below)
-`jexec 1 csh`
+````
+jexec 1 csh
+````
 
 Stop the service
-`service htpc-manager stop`
+````
+service htpc-manager stop
+````
 
 Change to the directory the program installed to
-`cd /usr/pbi/htpc-manager-amd64/share/htpc-manager`
+````
+cd /usr/pbi/htpc-manager-amd64/share/htpc-manager
+````
 
 Backup the default install, just in case something breaks
-`tar zcvf HTPC-Manager.tgz HTPC-Manager/`
+````
+tar zcvf HTPC-Manager.tgz HTPC-Manager/
+````
 
 Remove the directory
-`rm -rf HTPC-Manager/`
+````
+rm -rf HTPC-Manager/
+````
 
 Git clone Hellowlol's fork
-`git clone https://github.com/Hellowlol/HTPC-Manager.git HTPC-Manager`
+````
+git clone https://github.com/Hellowlol/HTPC-Manager.git HTPC-Manager
+````
 
 Change the owner to meda
-`chown -R media:media HTPC-Manager`
+````
+chown -R media:media HTPC-Manager
+````
 
 Start the service
-`service htpc-manager start`
+````
+service htpc-manager start
+````
 
 HTPC-Manager should now be running on Hellowlol's fork.<br>You may need to reconfigure a few settings.
 
 If all is well, you can remove the backup or keep it somewhere else.
-`rm HTPC-Manager.tgz`
+````
+rm HTPC-Manager.tgz
+````
