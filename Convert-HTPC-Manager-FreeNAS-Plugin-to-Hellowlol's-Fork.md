@@ -1,4 +1,4 @@
-While you can install HTPC-Manager via the plugins interface in FreeNAS, it is the version from styxit. this guide will go over how to switch the FreeNAS HTPC-Manager plugin to Hellowlol's fork.
+This guide goes over how to switch the FreeNAS HTPC-Manager plugin to Hellowlol's fork. You will be installing the default FreeNAS HTPC-Manager plugin which is the main fork from styxit and changing it to use this fork instead.
 
 You will need ssh access to your FreeNAS box to do this.<br>These notes go over downloading HTPC-Manager into it's own plugin jail. You can also install HTPC-Manager along with other plugins into one plugin jail.
 
@@ -46,6 +46,12 @@ rm -rf HTPC-Manager/
 Git clone Hellowlol's fork
 ````
 git clone https://github.com/Hellowlol/HTPC-Manager.git HTPC-Manager
+````
+````
+
+If `git clone` fails, you may need to install it
+````
+pkg install git
 ````
 
 Change the owner to meda
