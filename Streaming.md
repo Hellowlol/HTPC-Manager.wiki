@@ -1,3 +1,11 @@
+install newer then 2.2.1, make sure the plugins are installed.
+
+verify that by going to http://blog.revolunet.com/VLCcontrols/src/simple.html
+
+from command prompt
+path/to/vlc.exe --intf http --http-port={interface-port} --http-password={password} --rtsp-port={transcode-port}
+
+Problems
 First check if your browser is not asking permission to run VLC, maybe on the popup window you can't see the warning.
 
 Second, check if HTPC Manager can communicate with VLC, in "Manage VLC" it shows a error or just says there are no transcode instances running (as expected)?
@@ -21,3 +29,8 @@ The medium profile uses Ogg that can play on MediaElement.js HTML5 player.
 The low profile user Flv that can play on Flash fallback, but it also uses h264 encoding that is broken in 2.2.1 stable.
 
 See that 2.2.2 will be released in a few weeks.
+
+supported formats:
+http://mediaelementjs.com/#devices
+
+see https://github.com/Hellowlol/HTPC-Manager/pull/128
