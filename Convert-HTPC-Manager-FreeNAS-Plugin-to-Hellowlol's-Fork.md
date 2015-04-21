@@ -53,6 +53,8 @@ git clone https://github.com/Hellowlol/HTPC-Manager.git HTPC-Manager
 If `git clone` fails, you may need to install it
 ````
 pkg install git
+pkg delete -f gettext
+pkg upgrade
 ````
 
 Change the owner to meda
