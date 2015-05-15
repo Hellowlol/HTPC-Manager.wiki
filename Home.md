@@ -3,6 +3,7 @@ Welcome to the HTPC-Manager wiki!
 Windows:
 
 [Full Screenshot Guide](http://www.htpcguides.com/install-htpc-manager-windows/)
+
 [Windows Reverse Proxy Guide](http://www.htpcguides.com/configure-htpc-manager-reverse-proxy-nginx-windows/)
 
 Mac OSX Guide:
