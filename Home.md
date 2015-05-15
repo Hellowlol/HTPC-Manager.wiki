@@ -4,7 +4,8 @@ Windows:
 
 [Full Screenshot Guide](http://www.htpcguides.com/install-htpc-manager-windows/)
 [Windows Reverse Proxy Guide](http://www.htpcguides.com/configure-htpc-manager-reverse-proxy-nginx-windows/)
-Mac OSX Guide
+
+Mac OSX Guide:
 
 [Step by step Mac Installation](http://www.htpcguides.com/install-htpc-manager-on-mac-osx/)
 
