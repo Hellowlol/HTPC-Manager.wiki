@@ -1,8 +1,8 @@
 This Wiki is for those of us that prefer to bypass FreeNAS plugins for whatever reason and install HTPC Manager in a FreeNAS jail. There are no real advantages or disadvantages over this install versus "replacing" the plugin available under FreeNAS 9.3
 
 1. Log into your FreeNAS via Web GUI and create a jail (please refer to FreeNAS documentation for instructions if unsure)
-2. SSH into your FreeNAS and run the jls command to see the list of jails on your system
-3. Run jexec [JID] csh to enter the jail
+2. SSH into your FreeNAS and run the `jls` command to see the list of jails on your system
+3. Run `jexec [JID] csh` to enter the jail
 4. Run the following commands:
 
     `pkg update & pkg upgrade`
