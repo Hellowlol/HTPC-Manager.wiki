@@ -36,3 +36,5 @@ This Wiki is for those of us that prefer to bypass FreeNAS plugins for whatever 
     `python Htpc.py --daemon` (this ensures HTPC Manager runs in the background)
 
 If you followed the steps above and entered the commands as shown above, you should have a working instance of HTPC Manager on your FreeNAS. Enjoy!
+
+Please note that the init scripts provided in the code are not compatible with FreeNAS/FreeBSD. This means that, until a script is included in the code, the `python Htpc.py --daemon` command will need to be ran anytime you reboot.
