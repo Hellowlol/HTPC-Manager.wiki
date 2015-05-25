@@ -5,8 +5,6 @@ This Wiki is for those of us that prefer to bypass FreeNAS plugins for whatever 
 3. Run `jexec [JID] csh` to enter the jail
 4. Run the following commands:
 
-    `pkg update & pkg upgrade`
-
     `pkg install python`
 
     `pkg install git (should already be installed)`
@@ -15,7 +13,7 @@ This Wiki is for those of us that prefer to bypass FreeNAS plugins for whatever 
 
     `pkg install nano` (optional, but recommended if you need to edit files)
 
-    `pkg install py27-sqlite3-2.7.9_6`
+    `pkg install py27-sqlite3`
 
     `cd /media`
 
