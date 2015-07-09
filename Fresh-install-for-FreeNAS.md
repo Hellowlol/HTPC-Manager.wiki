@@ -5,7 +5,7 @@ This Wiki is for those of us that prefer to bypass FreeNAS plugins for whatever 
 3. Run `jexec [JID] csh` to enter the jail
 4. Run the following commands:
 
-    `pkg install -y python git wget nano py27-sqlite3`
+    `pkg install -y python git wget nano py27-sqlite3 py27-cherrypy`
 
     `wget --no-check-certificate https://bootstrap.pypa.io/get-pip.py`
 
