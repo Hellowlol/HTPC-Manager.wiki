@@ -5,17 +5,7 @@ This Wiki is for those of us that prefer to bypass FreeNAS plugins for whatever 
 3. Run `jexec [JID] csh` to enter the jail
 4. Run the following commands:
 
-    `pkg install python`
-
-    `pkg install git (should already be installed)`
-
-    `pkg install wget`
-
-    `pkg install nano` (optional, but recommended if you need to edit files)
-
-    `pkg install py27-sqlite3`
-
-    `cd /media`
+    `pkg install -y python git wget nano py27-sqlite3`
 
     `wget --no-check-certificate https://bootstrap.pypa.io/get-pip.py`
 
@@ -26,6 +16,8 @@ This Wiki is for those of us that prefer to bypass FreeNAS plugins for whatever 
     `pip install pyopenssl`
 
     `pip install pillow`
+
+    `cd /usr/local`
 
     `git clone https://github.com/Hellowlol/HTPC-Manager.git`
 
