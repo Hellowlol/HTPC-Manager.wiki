@@ -14,7 +14,7 @@ Make a new file in your favorite editor paste this in
                 #
                  test': htpc.WEBDIR + "mynewmodule/test",
                 # is used for 
-                'id': 'nzbsearch',
+                'id': 'mynewmodule',
                 'fields': [
                     '''
                     type referes to html input type ex text, option, password
