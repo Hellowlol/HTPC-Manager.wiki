@@ -66,7 +66,7 @@ Next step is to set the index. Cherrypys index is something special. Add this tw
 
 It should look like this:
 ![Module](http://i.imgur.com/1kKPJJl.png)
-Thats isnt very pretty
+Thats isnt _very pretty_
 
 Lets make it look like HTPC-Manager!
 Open a new tab in your editor, paste the code below. Save it as mynewmodule.html and while you at it in /interfaces/default/html folder, make a empty js and css file in the js and css folder. Use the same name, just remember to replace the extention
@@ -90,7 +90,24 @@ In newmodule.py, we need to replace the last line in the index function with thi
    return serve_template('mynewmodule.html', scriptname='mynewmodule')
 ```
    
-
 Does it look like this?
 ![](http://i.imgur.com/4MKUTOv.png)
 If not make sure you have pasted it correctly. (Your code code should look like this: link to gist/commit)
+
+Usually the module fetch something from a web service. So let make sure the test function works.
+Add:
+
+```
+    @cherrypy.expose()
+    @require()
+    def test(self):
+        # Pressing the test button on the settings page calls this function
+        # htpc.settings.get('keyname', 'default_value') is used for database access
+        ssl = 's' if htpc.settings.get('mynewmodule_ssl', '') else ''
+        url = 'http%s://%s:%s' % (ssl, htpc.settings.get('mynewmodule_host'), htpc.settings.get('mynewmodule_host'))
+        result = requests.get(url)
+        return result.content
+```
+
+Go to the settings page and enter the host and port. Press the test button, if it was a success it should look like this:
+![test button on settings page](http://i.imgur.com/le9WR7j.png)
