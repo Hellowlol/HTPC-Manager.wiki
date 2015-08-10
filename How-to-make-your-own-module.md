@@ -1,7 +1,8 @@
-Fix markdown
 This intended to be a quick guide on how  to make your own module. Its a work in process.
 
 **Make a new file in your favorite editor and paste this in**
+
+`#` Is a comment in python. Thus you can write what ever you want on that line
     
 ```
 #!/usr/bin/env python
