@@ -38,25 +38,26 @@ class Mynewmodule(object):
 
             'fields': [
                 {'type': 'bool', 'label': 'Enable', 'name': 'mynewmodule_enable'},
-                {'type': 'text', 'label': 'Menu name', 'name': 'mynewmodule_enable'},
+                {'type': 'text', 'label': 'Menu name', 'name': 'mynewmodule_name'},
                 {'type': 'text', 'label': 'Host', 'name': 'mynewmodule_host'},
+                {'type': 'text', 'label': 'Host', 'name': 'mynewmodule_port'},
                 {'type': 'text', 'label': 'Apikey', 'name': 'mynewmodule_apikey'},
                 {'type': 'bool', 'label': 'Use SSL', 'name': 'mynewmodule_ssl'}
             ]
         })
 ```
 
-In Htpc.py, find the function load_module, after the last lime of the function add:
+In Htpc.py, find the function <load_module>, after the last line of the function add:
     
     from modules.mynewmodule import Mynewmodule
     htpc.ROOT.mynewmodule = Mynewmodule()
 
-Great! you have made a settings page to your module! Lets check it out.
+Great! You have just made a settings page to your module! Lets check it out.
 
 It should look something like this:
 ![Settings page](http://i.imgur.com/bJ0fv5M.png)
 
-Next step is to set the index. Cherrypys index is something special. Add this two line below the rest of you code in mynewmodule.py. Remember the indents!
+Next step is to make the module page "work". Add this two line below the rest of you code in mynewmodule.py. Remember the indents!
     
     @cherrypy.expose()  # exposes the module to the handler. (So /mynewmodule return something)
     @require()  # Adds user control so this is protected
