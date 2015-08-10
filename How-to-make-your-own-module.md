@@ -38,7 +38,7 @@ class Mynewmodule(object):
                 {'type': 'bool', 'label': 'Enable', 'name': 'mynewmodule_enable'},
                 {'type': 'text', 'label': 'Menu name', 'name': 'mynewmodule_name'},
                 {'type': 'text', 'label': 'Host', 'name': 'mynewmodule_host'},
-                {'type': 'text', 'label': 'Host', 'name': 'mynewmodule_port'},
+                {'type': 'text', 'label': 'port', 'name': 'mynewmodule_port'},
                 {'type': 'text', 'label': 'Apikey', 'name': 'mynewmodule_apikey'},
                 {'type': 'bool', 'label': 'Use SSL', 'name': 'mynewmodule_ssl'}
             ]
