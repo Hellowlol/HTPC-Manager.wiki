@@ -46,7 +46,7 @@ class Mynewmodule(object):
         })
 ```
 
-In Htpc.py, find the function <load_module>, after the last line of the function add:
+In Htpc.py, find the function '<load_module>', after the last line of the function add:
     
     from modules.mynewmodule import Mynewmodule
     htpc.ROOT.mynewmodule = Mynewmodule()
