@@ -33,8 +33,6 @@ class Mynewmodule(object):
             #name: is the key that the db use to find stuff.
             #desc: Add a description about that option
             #fbutton: Adds a button(link) next to the input example xxx
-            #placeholder: Adds that text as a placeholder to the input field
-
 
             'fields': [
                 {'type': 'bool', 'label': 'Enable', 'name': 'mynewmodule_enable'},
