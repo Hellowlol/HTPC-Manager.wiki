@@ -31,7 +31,7 @@ If you followed the steps above and entered the commands as shown above, you sho
 
 For SSL...
 
-    `pkg install -y openssl`
+    `pkg install -y openssl py27-openssl`
 
     `cd /usr/local/HTPC-Manager`
 
