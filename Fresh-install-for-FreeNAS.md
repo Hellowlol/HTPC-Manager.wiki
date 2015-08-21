@@ -17,8 +17,6 @@ This Wiki is for those of us that prefer to bypass FreeNAS plugins for whatever 
 
     `pip install pillow`
 
-    `pip install cherrypy`
-
     `cd /usr/local`
 
     `git clone https://github.com/Hellowlol/HTPC-Manager.git`
