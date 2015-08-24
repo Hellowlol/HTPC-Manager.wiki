@@ -4,8 +4,11 @@ This Wiki is for those of us that prefer to bypass FreeNAS plugins for whatever 
 2. SSH into your FreeNAS and run the `jls` command to see the list of jails on your system
 3. Run `jexec [JID] csh` to enter the jail
 4. Run the following commands:
+    `pkg upgrade`
 
     `pkg install -y python git wget nano py27-sqlite3 py27-openssl`
+
+    `cd /media`
 
     `wget --no-check-certificate https://bootstrap.pypa.io/get-pip.py`
 
