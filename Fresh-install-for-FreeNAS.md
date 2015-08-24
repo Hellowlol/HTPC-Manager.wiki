@@ -5,15 +5,13 @@ This Wiki is for those of us that prefer to bypass FreeNAS plugins for whatever 
 3. Run `jexec [JID] csh` to enter the jail
 4. Run the following commands:
 
-    `pkg install -y python git wget nano py27-sqlite3 openssl`
+    `pkg install -y python git wget nano py27-sqlite3 py27-openssl`
 
     `wget --no-check-certificate https://bootstrap.pypa.io/get-pip.py`
 
     `python get-pip.py`
 
     `pip install psutil`
-
-    `pip install pyopenssl`
 
     `pip install pillow`
 
@@ -26,28 +24,6 @@ This Wiki is for those of us that prefer to bypass FreeNAS plugins for whatever 
     `python Htpc.py --daemon` (this ensures HTPC Manager runs in the background)
 
 If you followed the steps above and entered the commands as shown above, you should have a working instance of HTPC Manager on your FreeNAS. Enjoy!
-
-For SSL...
-
-    `pkg install -y openssl py27-openssl`
-
-    `cd /usr/local/HTPC-Manager`
-
-    `cp -R userdata userdata-backup` (just in case you need to revert settings)
-
-    `cd userdata`
-
-    `nano htpc.crt` (call this file whatever you want, just remember it and it's full path)
-
-    CRT file should contain all relevant SSL certificates (main as well as intermediates)
-
-    `nano htpc.key` (key used to create certificate)
-
-    `chmod 444 htpc*`
-
-    Go to HTPC and update settings to enable SSL and provide fullpath for CRT and Key files.
-
-    Restart HTPC Manager
 
 *** Using SSL implies you have a valid domain and SSL certificates. Google is your friend :)
 
