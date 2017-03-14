@@ -30,7 +30,7 @@ Use your package mananger
 
 [Ubuntu Step-by-step Guide](http://www.htpcguides.com/install-htpc-manager-ubuntu-linux/)
 
-[[Debian Wheezy (Raspberry) Smartmontools 5.42  Installation]
+[[Debian Wheezy (Raspberry) Smartmontools 5.42  Installation]]
 
 ## Synology DSM Guide:
 [Installation Guide for Synology DSM](../Installation-Guide-for-Synology-DSM)
