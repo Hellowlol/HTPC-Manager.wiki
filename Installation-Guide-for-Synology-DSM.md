@@ -1,6 +1,6 @@
 Note: Tested on DSM 6.1
 
-1. Log into your NAS as administrator 
+1. Log into your Synology NAS as administrator 
 
 2. Create a user account `htpcmanager` with any password. 
 
