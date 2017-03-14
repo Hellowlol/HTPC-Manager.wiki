@@ -33,3 +33,4 @@ Use your package mananger
 [[Debian Wheezy (Raspberry) Smartmontools 5.42  Installation]
 
 ## Synology DSM Guide:
+[Installation Guide for Synology DSM](../Installation-Guide-for-Synology-DSM)
