@@ -12,7 +12,7 @@ This setup was tested on on DSM 6.1
 
 4. Go back to the **Package Center** and chose the **Community** tab on the left panel. Find **HTPC-Manager** and click **Install** to start the install.
 
-5. On the **Choose Your Source** screen, type `git://github.com/Hellowlol/HTPC-Manager.git` for **Source URL** and `master2` for **Source branch** and then press **Next**. Press **Apply** to finish install.
+5. On the **Choose Your Source** screen, type `https://github.com/Hellowlol/HTPC-Manager.git` for **Source URL** and `master2` for **Source branch** and then press **Next**. Press **Apply** to finish install.
 
 6. Go back to the **Package Center** and chose the **Installed** tab on the left panel. Find **HTPC-Manager** and click to view it. Here, the **Status** will say _Running_ and at the bottom there will be a **URL** heading with a link right below it ending with _8087_ (i.e. _http://XXXXXX:8087_) 
 
