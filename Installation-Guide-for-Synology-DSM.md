@@ -1,0 +1,13 @@
+Note: Tested on DSM 6.1
+
+1. Log into your NAS as administrator and go to **Main Menu → Package Center → Settings** and set Trust Level to _Synology Inc. and trusted publishers_.
+
+2. Create a user account `htpcmanager` with any password. 
+
+3. In the **Package Sources** tab, click **Add**, type `SynoCommunity` as **Name** and `http://packages.synocommunity.com/` as **Location** and then press **OK** to validate.
+
+4. Go back to the **Package Center** and chose the **Community** tab on the left panel. Find **HTPC-Manager** and click **Install** to start the install.
+
+5. On the **Choose Your Source** screen, type `git://github.com/Hellowlol/HTPC-Manager.git` for **Source URL** and `master2` for **Source branch** and then press **Next**. Press **Apply** to finish install.
+
+6. Go back to the **Package Center** and chose the **Installed** tab on the left panel. Find **HTPC-Manager** and click to view it. Here, the **Status** will say _Running_ and at the bottom there will be a **URL** heading with a link right below it ending with _8087_. Launch HTC-Manager by click this link. 
