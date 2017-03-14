@@ -1,7 +1,5 @@
 This setup was tested on on DSM 6.1
 
-##Installation:
-
 1. Log into your Synology NAS as administrator 
 
 2. Create a user account `htpcmanager` with any password. This is needed by the SynoCommunity package you will install.  
