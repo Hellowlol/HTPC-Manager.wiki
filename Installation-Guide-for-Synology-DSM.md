@@ -1,4 +1,4 @@
-This setup was tested on on DSM 6.1
+This install was tested on DSM 6.1
 
 1. Log into your Synology NAS as administrator 
 
