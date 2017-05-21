@@ -14,4 +14,4 @@ This install was tested on DSM 6.1
 
 6. Go back to the **Package Center** and chose the **Installed** tab on the left panel. Find **HTPC-Manager** and click to view it. Here, the **Status** will say _Running_ and at the bottom there will be a **URL** heading with a link right below it ending with _8087_ (i.e. _http://XXXXXX:8087_) 
 
-7. Launch **HTC-Manager** by clicking this link. 
+7. Launch **HTPC-Manager** by clicking this link. 
